@@ -14,22 +14,22 @@ PFFW runs on amd64 and arm64 architectures. So, the PFFW project releases instal
 
 Amd64:
 
-- [pffw80\_20261212\_amd64.iso](https://drive.google.com/file/d/1nBoGP1Ck6QuaQK83Dh2mntH6ziW2Mis-/view?usp=sharing)
-	+ SHA256 checksum: e3f41c42e116c4280e045cffdeaee911b89afe8eb165fe620a57698e1ccf5990
+- [pffw80\_20261212\_amd64.iso](https://drive.google.com/file/d/1YF0fGgxTQbKur5w8kDN87dTOLavYHg84/view?usp=sharing)
+	+ SHA256 checksum: a558ae2b5ecaaf1348c7a16d52fbdfe5d86998e436d54316754a518f65821da5
 	+ Tested on VMware
 
-- [pffw80\_20261212\_amd64.img](https://drive.google.com/file/d/1A88gxieORICgqnOGC2Et8et6cmM8MBVR/view?usp=sharing)
-	+ SHA256 checksum: 255908ac949c98caf86093a91583291bc4be94696bf4d14436cfd1935f4e3ee9
+- [pffw80\_20261212\_amd64.img](https://drive.google.com/file/d/1ckxmVCABHJqPcnp8bd3H29UaIAWTUUYe/view?usp=sharing)
+	+ SHA256 checksum: 55205fb8aa553f751e087a9b287f4393c90239ec9ea06cbce35fd8a6fc0c6853
 	+ Tested on bare hardware
 
 Arm64:
 
-- [pffw80\_20261212\_arm64.iso](https://drive.google.com/file/d/1U8Ovgn9LjBNwUE-Dq5Gn_Orye3DEJhvL/view?usp=sharing)
-	+ SHA256 checksum: b7c4d17fc3b9d1b376722cf1cab0ead9f5fb341e0763aa5a755ad87155124c8e
+- [pffw80\_20261212\_arm64.iso](https://drive.google.com/file/d/1Fja4tKgLzZwabxNwi8M1GgnGIepx7_PP/view?usp=sharing)
+	+ SHA256 checksum: dd703c782aafa0027c14146ecaa10760a5e71c90f7d793ffb83d098e98eee1ed
 	+ Tested on UTM for macOS
 
-- [pffw80\_20261212\_arm64.img](https://drive.google.com/file/d/1a6-PxZZOd-tZsKZuaGGb059PmHhCnUUn/view?usp=sharing)
-	+ SHA256 checksum: e34fbb25cb275a1f53a38f5fce9de2b48691a383ecba2328fdde01ee56bde636
+- [pffw80\_20261212\_arm64.img](https://drive.google.com/file/d/1EXATfAzJ6TBACnYiZZbxWVbMdiwzp1Z1/view?usp=sharing)
+	+ SHA256 checksum: b92e0f38fea10de9b9bdc77eac3a7aa546a20b2f314ec13b013f0445116ec994
 	+ Tested on Raspberry Pi 4 Model B
 
 Make sure the SHA256 checksums are correct.
