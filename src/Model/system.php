@@ -898,6 +898,7 @@ class System extends Model
 			if ($retval !== 0) {
 				$result= FALSE;
 			}
+			exec("/sbin/chown -R _symux:_symux {$this->PFFWDIR}/symon/rrds/localhost/*.rrd 2>&1", $output, $retval);
 		}
 		else {
 			$result= FALSE;
@@ -1354,7 +1355,7 @@ class System extends Model
 		$count= 10;
 		$retval= FALSE;
 
-		/// @attention snort and pmacct have multiple lines in rc.local, hence the while loop
+		/// @attention suricata and pmacct have multiple lines in rc.local, hence the while loop
 		/// @attention $count should come first in the if condition to be decremented on each iteration of the loop
 		while ($count-- && $this->ReplaceRegexp($this->confDir.'rc.local', "/^(\h*$service\b.*)$/m", '#${1}')) {
 			$retval= TRUE;

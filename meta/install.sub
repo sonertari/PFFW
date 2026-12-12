@@ -618,6 +618,7 @@ __EOT
 			case $_f in
 			symon-*)	echo "Installing symux..."
 				pkg_add symux || _installerror=1
+				useradd -c "symux daemon" -d /nonexistent -s /sbin/nologin _symux || _installerror=1
 				;;
 			collectd-*)	echo "Installing collectd plugins..."
 				pkg_add collectd-rrdtool || _installerror=1
@@ -1010,7 +1011,7 @@ __EOT
 # #######################################################################
 # Initial actions common to both installs and upgrades.
 # #######################################################################
-VERSION='7.9'
+VERSION='8.0'
 ARCH=$(/usr/bin/machine)
 
 VMAJ=${VERSION%%\.*}
@@ -1040,12 +1041,20 @@ DKDEVS=$(scan_dmesg "${MDDKDEVS:-/^[sw]d[0-9][0-9]* /s/ .*//p}")
 CDDEVS=$(scan_dmesg "${MDCDDEVS:-/^cd[0-9][0-9]* /s/ .*//p}")
 [[ -z $CDDEVS ]] && CDDEVS="cd0,cd1,cd2"
 
+# amd64 and aarch64 have different php versions on OpenBSD 8.0
+ARCHSETS=
+if [[ $ARCH == amd64 ]]; then
+	ARCHSETS="php-8.5.12p0.tgz"
+else
+	ARCHSETS="php-8.5.11.tgz"
+fi
+
 # Selected sets will be installed in the order they are listed in $THESETS.
-THESETS="dnsmasq-2.92.tgz \
-		symon-2.89p0.tgz \
+THESETS="dnsmasq-2.93.tgz \
+		symon-2.91.tgz \
 		collectd-5.12.0p0.tgz \
-		pftop-0.7p19.tgz \
-		php-8.5.5.tgz \
+		pftop-0.7p21.tgz \
+		$ARCHSETS \
 		$CW_WEBIF_TARFILE \
 		$CW_CONFIG_TARFILE"
 

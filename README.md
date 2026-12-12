@@ -14,21 +14,21 @@ PFFW runs on amd64 and arm64 architectures. So, the PFFW project releases instal
 
 Amd64:
 
-- [pffw79\_20260827\_amd64.iso](https://drive.google.com/file/d/1nBoGP1Ck6QuaQK83Dh2mntH6ziW2Mis-/view?usp=sharing)
+- [pffw80\_20261212\_amd64.iso](https://drive.google.com/file/d/1nBoGP1Ck6QuaQK83Dh2mntH6ziW2Mis-/view?usp=sharing)
 	+ SHA256 checksum: e3f41c42e116c4280e045cffdeaee911b89afe8eb165fe620a57698e1ccf5990
 	+ Tested on VMware
 
-- [pffw79\_20260827\_amd64.img](https://drive.google.com/file/d/1A88gxieORICgqnOGC2Et8et6cmM8MBVR/view?usp=sharing)
+- [pffw80\_20261212\_amd64.img](https://drive.google.com/file/d/1A88gxieORICgqnOGC2Et8et6cmM8MBVR/view?usp=sharing)
 	+ SHA256 checksum: 255908ac949c98caf86093a91583291bc4be94696bf4d14436cfd1935f4e3ee9
 	+ Tested on bare hardware
 
 Arm64:
 
-- [pffw79\_20260827\_arm64.iso](https://drive.google.com/file/d/1U8Ovgn9LjBNwUE-Dq5Gn_Orye3DEJhvL/view?usp=sharing)
+- [pffw80\_20261212\_arm64.iso](https://drive.google.com/file/d/1U8Ovgn9LjBNwUE-Dq5Gn_Orye3DEJhvL/view?usp=sharing)
 	+ SHA256 checksum: b7c4d17fc3b9d1b376722cf1cab0ead9f5fb341e0763aa5a755ad87155124c8e
 	+ Tested on UTM for macOS
 
-- [pffw79\_20260827\_arm64.img](https://drive.google.com/file/d/1a6-PxZZOd-tZsKZuaGGb059PmHhCnUUn/view?usp=sharing)
+- [pffw80\_20261212\_arm64.img](https://drive.google.com/file/d/1a6-PxZZOd-tZsKZuaGGb059PmHhCnUUn/view?usp=sharing)
 	+ SHA256 checksum: e34fbb25cb275a1f53a38f5fce9de2b48691a383ecba2328fdde01ee56bde636
 	+ Tested on Raspberry Pi 4 Model B
 
@@ -114,7 +114,7 @@ A few notes about PFFW installation:
 
 ## How to build
 
-The purpose in this section is to build the installation iso or img file using the createiso or createimg script, respectively, at the root of the project source tree. You are expected to be doing these on an OpenBSD 7.9 and have installed git, gettext, and doxygen on it.
+The purpose in this section is to build the installation iso or img file using the createiso or createimg script, respectively, at the root of the project source tree. You are expected to be doing these on an OpenBSD 8.0 and have installed git, gettext, and doxygen on it.
 
 ### Build summary
 
